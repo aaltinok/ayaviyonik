@@ -1,0 +1,73 @@
+senaryo,metrik,etiket,birim,parametre,parametre_adi,y_dusuk,y_nom,y_yuksek,etki,elastikiyet,sira
+C2,optik_min,C2: en düşük optik verim,%,R,Yalıtım direnci R,85.00149852051992,85.00149852051992,85.00149852051992,0.0,0.0,2.0
+C2,optik_min,C2: en düşük optik verim,%,C,Isıl kapasite C,85.00149852051992,85.00149852051992,85.00149852051992,0.0,0.0,2.0
+C2,optik_min,C2: en düşük optik verim,%,Q,İç ısı üretimi Q_iç,85.00149852051992,85.00149852051992,85.00149852051992,0.0,0.0,2.0
+C2,optik_min,C2: en düşük optik verim,%,F,Ay yüzeyi görüş faktörü F,85.00149852051992,85.00149852051992,85.00149852051992,0.0,0.0,2.0
+C2,optik_min,C2: en düşük optik verim,%,baz_doz,Baz GCR doz hızı,85.00149852051992,85.00149852051992,85.00149852051992,0.0,0.0,2.0
+C2,optik_min,C2: en düşük optik verim,%,spe,SPE doz büyüklüğü,85.00149852051992,85.00149852051992,85.00149852051992,0.0,0.0,2.0
+C2,optik_min,C2: en düşük optik verim,%,see_k,SEE katsayısı K_SEE,85.00149852051992,85.00149852051992,85.00149852051992,0.0,0.0,2.0
+C2,optik_min,C2: en düşük optik verim,%,toz_beta,Toz kayıp katsayısı β,87.80945177017881,85.00149852051992,82.28333744349531,-5.526114326683498,-0.16252990896829475,1.0
+R2,kum_doz,R2: 24 sa birikimli doz,mSv,R,Yalıtım direnci R,201.21228466666656,201.21228466666656,201.21228466666656,0.0,0.0,3.0
+R2,bit_flip_toplam,R2: toplam bit flip,adet,R,Yalıtım direnci R,1205.0,1205.0,1205.0,0.0,0.0,4.0
+R2,kum_doz,R2: 24 sa birikimli doz,mSv,C,Isıl kapasite C,201.21228466666656,201.21228466666656,201.21228466666656,0.0,0.0,3.0
+R2,bit_flip_toplam,R2: toplam bit flip,adet,C,Isıl kapasite C,1205.0,1205.0,1205.0,0.0,0.0,4.0
+R2,kum_doz,R2: 24 sa birikimli doz,mSv,Q,İç ısı üretimi Q_iç,201.21228466666656,201.21228466666656,201.21228466666656,0.0,0.0,3.0
+R2,bit_flip_toplam,R2: toplam bit flip,adet,Q,İç ısı üretimi Q_iç,1205.0,1205.0,1205.0,0.0,0.0,4.0
+R2,kum_doz,R2: 24 sa birikimli doz,mSv,F,Ay yüzeyi görüş faktörü F,201.21228466666656,201.21228466666656,201.21228466666656,0.0,0.0,3.0
+R2,bit_flip_toplam,R2: toplam bit flip,adet,F,Ay yüzeyi görüş faktörü F,1205.0,1205.0,1205.0,0.0,0.0,4.0
+R2,kum_doz,R2: 24 sa birikimli doz,mSv,baz_doz,Baz GCR doz hızı,200.94062006666687,201.21228466666656,201.48394926666654,0.5433291999996754,0.006750696172698507,2.0
+R2,bit_flip_toplam,R2: toplam bit flip,adet,baz_doz,Baz GCR doz hızı,1205.0,1205.0,1206.0,1.0,0.002074688796680498,3.0
+R2,kum_doz,R2: 24 sa birikimli doz,mSv,spe,SPE doz büyüklüğü,161.2414923333335,201.21228466666656,241.18307699999977,79.94158466666627,0.993249303827293,1.0
+R2,bit_flip_toplam,R2: toplam bit flip,adet,spe,SPE doz büyüklüğü,990.0,1205.0,1481.0,491.0,1.0186721991701244,2.0
+R2,kum_doz,R2: 24 sa birikimli doz,mSv,see_k,SEE katsayısı K_SEE,201.21228466666656,201.21228466666656,201.21228466666656,0.0,0.0,3.0
+R2,bit_flip_toplam,R2: toplam bit flip,adet,see_k,SEE katsayısı K_SEE,988.0,1205.0,1481.0,493.0,1.0228215767634854,1.0
+R2,kum_doz,R2: 24 sa birikimli doz,mSv,toz_beta,Toz kayıp katsayısı β,201.21228466666656,201.21228466666656,201.21228466666656,0.0,0.0,3.0
+R2,bit_flip_toplam,R2: toplam bit flip,adet,toz_beta,Toz kayıp katsayısı β,1205.0,1205.0,1205.0,0.0,0.0,4.0
+R4,t_R4_sa,R4: doz limiti alarmı zamanı,sa,R,Yalıtım direnci R,275.6666666666667,275.6666666666667,275.6666666666667,0.0,0.0,2.0
+R4,t_R4_sa,R4: doz limiti alarmı zamanı,sa,C,Isıl kapasite C,275.6666666666667,275.6666666666667,275.6666666666667,0.0,0.0,2.0
+R4,t_R4_sa,R4: doz limiti alarmı zamanı,sa,Q,İç ısı üretimi Q_iç,275.6666666666667,275.6666666666667,275.6666666666667,0.0,0.0,2.0
+R4,t_R4_sa,R4: doz limiti alarmı zamanı,sa,F,Ay yüzeyi görüş faktörü F,275.6666666666667,275.6666666666667,275.6666666666667,0.0,0.0,2.0
+R4,t_R4_sa,R4: doz limiti alarmı zamanı,sa,baz_doz,Baz GCR doz hızı,279.1666666666667,275.6666666666667,272.26666666666665,-6.900000000000034,-0.06257557436517563,1.0
+R4,t_R4_sa,R4: doz limiti alarmı zamanı,sa,spe,SPE doz büyüklüğü,275.6666666666667,275.6666666666667,275.6666666666667,0.0,0.0,2.0
+R4,t_R4_sa,R4: doz limiti alarmı zamanı,sa,see_k,SEE katsayısı K_SEE,275.6666666666667,275.6666666666667,275.6666666666667,0.0,0.0,2.0
+R4,t_R4_sa,R4: doz limiti alarmı zamanı,sa,toz_beta,Toz kayıp katsayısı β,275.6666666666667,275.6666666666667,275.6666666666667,0.0,0.0,2.0
+T2,T_ic_son,T2: 24 sa sonu iç sıcaklık,°C,R,Yalıtım direnci R,-9.636016973092353,-1.9547992695779612,3.337547968039644,12.973564941131997,0.11959618852204723,1.0
+T2,T_ic_son,T2: 24 sa sonu iç sıcaklık,°C,C,Isıl kapasite C,-6.916978269260426,-1.9547992695779612,1.4651477536829702,8.382126022943396,0.07727022823751531,2.0
+T2,T_ic_son,T2: 24 sa sonu iç sıcaklık,°C,Q,İç ısı üretimi Q_iç,-4.172642435085436,-1.9547992695779612,0.2630438959293997,4.435686331014836,0.040890162501659374,3.0
+T2,T_ic_son,T2: 24 sa sonu iç sıcaklık,°C,F,Ay yüzeyi görüş faktörü F,-2.513660402100072,-1.9547992695779612,-1.4744573322637393,1.0392030698363328,0.00957984384529484,4.0
+T2,T_ic_son,T2: 24 sa sonu iç sıcaklık,°C,baz_doz,Baz GCR doz hızı,-1.9547992695779612,-1.9547992695779612,-1.9547992695779612,0.0,0.0,5.0
+T2,T_ic_son,T2: 24 sa sonu iç sıcaklık,°C,spe,SPE doz büyüklüğü,-1.9547992695779612,-1.9547992695779612,-1.9547992695779612,0.0,0.0,5.0
+T2,T_ic_son,T2: 24 sa sonu iç sıcaklık,°C,see_k,SEE katsayısı K_SEE,-1.9547992695779612,-1.9547992695779612,-1.9547992695779612,0.0,0.0,5.0
+T2,T_ic_son,T2: 24 sa sonu iç sıcaklık,°C,toz_beta,Toz kayıp katsayısı β,-1.9547992695779612,-1.9547992695779612,-1.9547992695779612,0.0,0.0,5.0
+T4,T_ic_min,T4: en düşük iç sıcaklık,°C,R,Yalıtım direnci R,-55.684400226723426,-41.62957883807468,-31.511062951017834,24.17333727570559,0.26102813257668067,1.0
+T4,T_ic_min,T4: en düşük iç sıcaklık,°C,C,Isıl kapasite C,-53.777900050750134,-41.62957883807468,-32.88053452141156,20.897365529338572,0.22565358840120373,2.0
+T4,T_ic_min,T4: en düşük iç sıcaklık,°C,Q,İç ısı üretimi Q_iç,-43.22421491464314,-41.62957883807468,-40.03494276150661,3.1892721531365282,0.034438346055291946,3.0
+T4,T_ic_min,T4: en düşük iç sıcaklık,°C,F,Ay yüzeyi görüş faktörü F,-42.80873464937099,-41.62957883807468,-40.61609274596145,2.1926419034095375,0.023676549701376066,4.0
+T4,T_ic_min,T4: en düşük iç sıcaklık,°C,baz_doz,Baz GCR doz hızı,-41.62957883807468,-41.62957883807468,-41.62957883807468,0.0,0.0,5.0
+T4,T_ic_min,T4: en düşük iç sıcaklık,°C,spe,SPE doz büyüklüğü,-41.62957883807468,-41.62957883807468,-41.62957883807468,0.0,0.0,5.0
+T4,T_ic_min,T4: en düşük iç sıcaklık,°C,see_k,SEE katsayısı K_SEE,-41.62957883807468,-41.62957883807468,-41.62957883807468,0.0,0.0,5.0
+T4,T_ic_min,T4: en düşük iç sıcaklık,°C,toz_beta,Toz kayıp katsayısı β,-41.62957883807468,-41.62957883807468,-41.62957883807468,0.0,0.0,5.0
+T5,T_ic_max,T5: en yüksek iç sıcaklık,°C,R,Yalıtım direnci R,64.09948210004632,66.4645982286122,68.10783908242132,4.008356982375005,0.029506659926296606,4.0
+T5,T_ic_max,T5: en yüksek iç sıcaklık,°C,C,Isıl kapasite C,76.35003936859692,66.4645982286122,59.51666394286883,-16.833375425728093,-0.12391528156864355,2.0
+T5,T_ic_max,T5: en yüksek iç sıcaklık,°C,Q,İç ısı üretimi Q_iç,56.363000830359624,66.4645982286122,76.56619562686649,20.203194796506864,0.14872148386644915,1.0
+T5,T_ic_max,T5: en yüksek iç sıcaklık,°C,F,Ay yüzeyi görüş faktörü F,63.091522688358566,66.4645982286122,69.36375991499,6.272237226631432,0.04617172862523171,3.0
+T5,T_ic_max,T5: en yüksek iç sıcaklık,°C,baz_doz,Baz GCR doz hızı,66.4645982286122,66.4645982286122,66.4645982286122,0.0,0.0,5.0
+T5,T_ic_max,T5: en yüksek iç sıcaklık,°C,spe,SPE doz büyüklüğü,66.4645982286122,66.4645982286122,66.4645982286122,0.0,0.0,5.0
+T5,T_ic_max,T5: en yüksek iç sıcaklık,°C,see_k,SEE katsayısı K_SEE,66.4645982286122,66.4645982286122,66.4645982286122,0.0,0.0,5.0
+T5,T_ic_max,T5: en yüksek iç sıcaklık,°C,toz_beta,Toz kayıp katsayısı β,66.4645982286122,66.4645982286122,66.4645982286122,0.0,0.0,5.0
+T6,soc_son,T6: gece sonu batarya SOC,%,R,Yalıtım direnci R,7.215277777771865,20.5619444444281,34.24805555552748,27.032777777755612,3.286748713237695,1.0
+T6,soc_son,T6: gece sonu batarya SOC,%,C,Isıl kapasite C,20.218888888872193,20.5619444444281,22.093055555537244,1.874166666665051,0.22786836523781615,3.0
+T6,soc_son,T6: gece sonu batarya SOC,%,Q,İç ısı üretimi Q_iç,20.98027777776628,20.5619444444281,21.46888888890778,0.4886111111415019,0.05940721127591441,4.0
+T6,soc_son,T6: gece sonu batarya SOC,%,F,Ay yüzeyi görüş faktörü F,19.706111111094774,20.5619444444281,22.844166666648075,3.1380555555533007,0.3815368196371689,2.0
+T6,soc_son,T6: gece sonu batarya SOC,%,baz_doz,Baz GCR doz hızı,20.5619444444281,20.5619444444281,20.5619444444281,0.0,0.0,5.0
+T6,soc_son,T6: gece sonu batarya SOC,%,spe,SPE doz büyüklüğü,20.5619444444281,20.5619444444281,20.5619444444281,0.0,0.0,5.0
+T6,soc_son,T6: gece sonu batarya SOC,%,see_k,SEE katsayısı K_SEE,20.5619444444281,20.5619444444281,20.5619444444281,0.0,0.0,5.0
+T6,soc_son,T6: gece sonu batarya SOC,%,toz_beta,Toz kayıp katsayısı β,20.5619444444281,20.5619444444281,20.5619444444281,0.0,0.0,5.0
+T7,t_P2_sa,T7: ısıtıcı kilidi zamanı,sa,R,Yalıtım direnci R,245.63333333333333,304.4166666666667,,,,
+T7,t_P2_sa,T7: ısıtıcı kilidi zamanı,sa,C,Isıl kapasite C,305.21666666666664,304.4166666666667,307.55,2.3333333333333712,0.019162332329592427,2.0
+T7,t_P2_sa,T7: ısıtıcı kilidi zamanı,sa,Q,İç ısı üretimi Q_iç,303.96666666666664,304.4166666666667,303.53333333333336,-0.4333333333332803,-0.003558718861209528,3.0
+T7,t_P2_sa,T7: ısıtıcı kilidi zamanı,sa,F,Ay yüzeyi görüş faktörü F,301.8,304.4166666666667,311.78333333333336,9.983333333333348,0.08198740761018353,1.0
+T7,t_P2_sa,T7: ısıtıcı kilidi zamanı,sa,baz_doz,Baz GCR doz hızı,304.4166666666667,304.4166666666667,304.4166666666667,0.0,0.0,4.0
+T7,t_P2_sa,T7: ısıtıcı kilidi zamanı,sa,spe,SPE doz büyüklüğü,304.4166666666667,304.4166666666667,304.4166666666667,0.0,0.0,4.0
+T7,t_P2_sa,T7: ısıtıcı kilidi zamanı,sa,see_k,SEE katsayısı K_SEE,304.4166666666667,304.4166666666667,304.4166666666667,0.0,0.0,4.0
+T7,t_P2_sa,T7: ısıtıcı kilidi zamanı,sa,toz_beta,Toz kayıp katsayısı β,304.4166666666667,304.4166666666667,304.4166666666667,0.0,0.0,4.0

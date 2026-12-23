@@ -1,0 +1,17 @@
+﻿Senaryo,Ad,Ortam,Süre (sa),T_iç min (°C),T_iç son (°C),T_iç maks (°C),Maks doz hızı (mSv/sa),Birikimli doz (mSv),Bit flip (adet),Min optik verim (%),Min batarya (%),Isıtıcı enerjisi (kWh),En yüksek alarm,Beklenen alarm,Tutarlılık
+T1,Aydınlık-Nominal,Aydınlık,24,20.0,26.9,26.9,0.06,1.4,25,97.8,—,—,YEŞİL,YEŞİL,Tutarlı
+T2,Karanlık-Nominal,Karanlık,30,-2.0,-2.0,20.0,0.06,1.7,31,97.3,—,—,SARI,SARI,Tutarlı
+T3,Aydınlık→Karanlık Geçiş,Geçiş,48,-2.8,-2.8,20.0,0.06,2.7,57,95.7,—,—,SARI,SARI,Tutarlı
+T4,Yalıtım Arızası,Karanlık,24,-41.6,-41.6,20.0,0.06,1.4,25,97.8,—,—,KIRMIZI,KIRMIZI,Tutarlı
+T5,Aşırı Isınma,Aydınlık,48,20.0,66.5,66.5,0.06,2.7,57,95.7,—,—,KIRMIZI,KIRMIZI,Tutarlı
+R1,Nominal GCR,Karanlık,24,2.2,2.2,20.0,0.06,1.4,25,97.8,—,—,YEŞİL,YEŞİL,Tutarlı
+R2,Güneş Patlaması (SPE),Karanlık,24,2.2,2.2,20.0,60.06,201.2,1205,97.8,—,—,KIRMIZI,KIRMIZI,Tutarlı
+R3,Bit Flip (SEE),Karanlık,24,2.2,2.2,20.0,0.06,1.4,207,97.8,—,—,SARI,SARI,Tutarlı
+C1,Asteroit Geçişi,Aydınlık,24,20.0,26.9,26.9,0.06,1.4,25,97.8,—,—,MAVİ,MAVİ,Tutarlı
+C2,Toz Akısı Artışı,Aydınlık,24,20.0,26.9,26.9,0.06,1.4,25,85.0,—,—,SARI,SARI,Tutarlı
+C3,Bütünleşik (T4+R2+C2),Karanlık,24,-41.6,-41.6,20.0,60.06,201.2,1205,85.0,—,—,KIRMIZI,KIRMIZI,Tutarlı
+S1,Sensör Kesintisi,Karanlık,24,2.2,2.2,20.0,0.06,1.4,25,97.8,—,—,SARI,SARI,Tutarlı
+T6,Uzun Gece — Isıtıcı Enerji Bütçesi,Uzun Gece,354,5.0,9.8,20.0,0.06,20.1,368,100.0,20.6,30.0,SARI,SARI,Tutarlı
+T7,Uzun Gece — Yetersiz Batarya,Uzun Gece,354,-23.5,-23.5,20.0,0.06,20.1,368,100.0,4.5,25.3,KIRMIZI,KIRMIZI,Tutarlı
+R4,Sessiz Doz Birikimi (14 gün),Aydınlık,336,6.5,13.3,36.5,0.91,304.7,2038,100.0,—,—,KIRMIZI,KIRMIZI,Tutarlı
+R5,Büyük Güneş Patlaması (Ağustos 1972 ölçeği),Karanlık,24,2.2,2.2,20.0,390.06,1300.4,7767,97.8,—,—,KIRMIZI,KIRMIZI,Tutarlı
